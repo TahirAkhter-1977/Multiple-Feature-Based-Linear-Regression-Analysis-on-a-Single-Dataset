@@ -55,7 +55,7 @@ print("="*60)
 df['Grade_Category'] = pd.cut(df['Exam_Score'], bins=[0, 50, 70, 100], labels=['Poor', 'Average', 'Good'])
 le = LabelEncoder()
 df['Grade_Category_Encoded'] = le.fit_transform(df['Grade_Category'])
-print("✓ Label Encoding applied to 'Grade_Category'")
+print("Label Encoding applied to 'Grade_Category'")
 target = 'Exam_Score'
 features = ['Hours_Studied', 'Sleep_Hours', 'Attendance', 'Previous_Score', 'Grade_Category_Encoded']
 
@@ -77,7 +77,7 @@ X_scaled = pd.DataFrame(
     columns=X.columns,
     index=X.index
 )
-print("✓ StandardScaler applied (mean=0, std=1)")
+print("StandardScaler applied (mean=0, std=1)")
 print("\n" + "="*60)
 print("STEP 7: Building 5 Simple Linear Regression Models")
 print("="*60)
@@ -159,9 +159,9 @@ print("\n" + "="*60)
 print(" ASSIGNMENT COMPLETED SUCCESSFULLY!")
 print("="*60)
 print("\nRequirements checked:")
-print("✓ Missing value treatment - DONE")
-print("✓ Duplicate value handling - DONE")
-print("✓ Label Encoding / One-Hot Encoding - DONE")
-print("✓ Standardization / Normalization - DONE")
-print("✓ 5 separate SLR models - DONE")
-print("✓ Best feature identified - DONE")
+print(" Missing value treatment - DONE")
+print(" Duplicate value handling - DONE")
+print(" Label Encoding / One-Hot Encoding - DONE")
+print(" Standardization / Normalization - DONE")
+print(" 5 separate SLR models - DONE")
+print("Best feature identified - DONE")
